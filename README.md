@@ -1,14 +1,13 @@
-# Hi, I'm Omar 🪽
+# Omar 🪽
 
-Founder of **[OMX](https://omxhub.com)**, based in Madinah.
-I build AI-powered tools and automations, together with AI agents, that make everyday life and small businesses easier.
+Founder of **[OMX](https://omxhub.com)**. I build open-source AI agent skills, practical automations, and lightweight web tools.
 
-Aviation background, airport coordinator by day, and I've been building PCs since 2009.
+Airport coordinator by day, aviation background, and custom PC builder since 2009.
 
-### 🛠 What I'm building
-- **[x-dashboard](https://github.com/omxhub/x-dashboard)**: a zero-cost, auto-linked X analytics dashboard (Hermes Agent plugin)
-- **[nebula-raid](https://github.com/omxhub/nebula-raid)**: an original vertical-scrolling browser shooter built with React
-- **[Saudi Tax Refund Guide](https://saudi-tax-refund.vercel.app/)**: an unofficial tax refund guide for travelers in 13 languages
+### 🛠 Featured Projects
+- **[life-os-skill](https://github.com/omxhub/life-os-skill)** — Universal, multilingual AI agent skill for the 1-Day Life Reset & Life RPG system (Hermes Agent, Claude Code, Cursor, ChatGPT, Grok)
+- **[x-dashboard](https://github.com/omxhub/x-dashboard)** — Zero-cost, auto-linked X analytics dashboard built as a Hermes Agent plugin
+- **[Saudi Tax Refund Guide](https://saudi-tax-refund.vercel.app/)** — Unofficial tourist VAT refund guide in 13 languages
 
-### 📫 Find me
-[X @omx0r](https://x.com/omx0r) · [omxhub.com](https://omxhub.com) · info@omxhub.com
+### 📫 Connect
+[X (@omx0r)](https://x.com/omx0r) · [omxhub.com](https://omxhub.com) · [info@omxhub.com](mailto:info@omxhub.com)
