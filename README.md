@@ -1,6 +1,6 @@
 # Omar 🪽
 
-Founder of **[OMX](https://omxhub.com)**. I build open-source AI agent skills, practical automations, and lightweight web tools.
+I build open-source AI agent skills, practical automations, and lightweight web tools. Find my work at **[OATZ — One Agent A to Z](https://oatz.sa/)**.
 
 Airport coordinator by day, aviation background, and custom PC builder since 2009.
 
@@ -10,4 +10,4 @@ Airport coordinator by day, aviation background, and custom PC builder since 200
 - **[Saudi Tax Refund Guide](https://saudi-tax-refund.vercel.app/)** — Unofficial tourist VAT refund guide in 13 languages
 
 ### 📫 Connect
-[X (@omx0r)](https://x.com/omx0r) · [omxhub.com](https://omxhub.com) · [info@omxhub.com](mailto:info@omxhub.com)
+[X (@oatzsa)](https://x.com/oatzsa) · [oatz.sa](https://oatz.sa/) · [omar@oatz.sa](mailto:omar@oatz.sa)
