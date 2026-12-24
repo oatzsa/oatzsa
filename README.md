@@ -20,3 +20,28 @@ Agent setup from A to Z, Telegram bots, task automation, Arabic–English transl
 ### 📫 Connect
 
 [X (@oatzsa)](https://x.com/oatzsa) · [oatz.sa](https://oatz.sa/) · [omar@oatz.sa](mailto:omar@oatz.sa)
+
+---
+
+## بالعربي
+
+مؤسس **[OATZ — One Agent A to Z](https://oatz.sa/)** في المدينة المنورة، السعودية. أبني وكلاء AI وأتمتة عملية وأدوات ويب خفيفة للأفراد والمنشآت الصغيرة، بالعربي والإنجليزي.
+
+منسق مطار في النهار، خلفية في الطيران، وأجمّع أجهزة كمبيوتر من 2009.
+
+### 🛠 أبرز الأعمال
+
+- **[OMXHub](https://omxhub.com/)** — فاحص أمان محلي للمهارات والأدوات. افحص أي ملف `SKILL.md` أو MCP json من الأوامر الخطرة والوصول لبيانات الاعتماد والتعليمات المخفية، 100% داخل متصفحك
+- **[OATZ CV](https://cv.oatz.sa/)** — فاحص ومحسّن سيرة ذاتية متوافق مع ATS، مصمم بالعربي أولًا لسوق العمل السعودي
+- **[arabic-no-slop](https://github.com/oatzsa/arabic-no-slop)** — مهارة وكيل تشيل حشو AI من المنشورات والإيميلات والكتابة التقنية بالعربي
+- **[life-os-skill](https://github.com/oatzsa/life-os-skill)** — مهارة وكيل AI عالمية ومتعددة اللغات لنظام إعادة ضبط الحياة في يوم واحد وLife RPG
+- **[x-dashboard](https://github.com/oatzsa/x-dashboard)** — لوحة تحليلات X بدون تكلفة، مبنية كإضافة لـ Hermes Agent
+- **[دليل استرداد ضريبة السعودية](https://saudi-tax-refund.vercel.app/)** — دليل غير رسمي لاسترداد ضريبة القيمة المضافة للسياح بـ16 لغة
+
+### ⚙️ ماذا أقدم
+
+إعداد وكلاء AI من الألف إلى الياء، بوتات تيليجرام، أتمتة مهام، ترجمة عربي–إنجليزي، وأدوات AI تحل مشكلة واحدة واضحة بدون تعقيد. التفاصيل في **[oatz.sa](https://oatz.sa/)**.
+
+### 📫 تواصل
+
+[X (@oatzsa)](https://x.com/oatzsa) · [oatz.sa](https://oatz.sa/) · [omar@oatz.sa](mailto:omar@oatz.sa)
