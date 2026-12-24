@@ -1,8 +1,8 @@
 # Omar
 
-مؤسس **[OATZ — One Agent A to Z](https://oatz.sa/)** في المدينة المنورة، السعودية. أبني وكلاء AI وأتمتة عملية وأدوات ويب خفيفة للأفراد والمنشآت الصغيرة، بالعربي والإنجليزي.
+أحوّل المهام المتكررة إلى وكلاء AI يشتغلون عنك. مؤسس **[OATZ — One Agent A to Z](https://oatz.sa/)** في المدينة المنورة، أبني وأعدّ وكلاء وأدوات أتمتة بالعربي والإنجليزي.
 
-منسق مطار في النهار، خلفية في الطيران، وأجمّع أجهزة كمبيوتر من 2009.
+مهتم بالتقنية منذ عام 2000.
 
 🔭 أشتغل حاليًا على: فاحص أمان المهارات والأدوات في OMXHub، وخدمات OATZ للأفراد والمنشآت الصغيرة.
 
@@ -27,9 +27,9 @@
 
 ## In English
 
-Founder of **[OATZ — One Agent A to Z](https://oatz.sa/)** in Madinah, Saudi Arabia. I build AI agents, practical automations, and lightweight web tools for individuals and small businesses, in Arabic and English.
+I turn repetitive tasks into AI agents that work for you. Founder of **[OATZ — One Agent A to Z](https://oatz.sa/)** in Madinah, I build and set up agents and automation tools in Arabic and English.
 
-Airport coordinator by day, aviation background, and custom PC builder since 2009.
+Interested in technology since 2000.
 
 🔭 Currently working on: the OMXHub skill and tool security scanner, and OATZ services for individuals and small businesses.
 
